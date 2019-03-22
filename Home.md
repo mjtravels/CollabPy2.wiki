@@ -10,6 +10,9 @@
   * \# of people scheduled to attend future meetups
   * frequency of past & future meetups (might need to set a cutoff)
   * longevity of group
+* Data analysis:
+  * Provide a Meetup score for the city based on combination of personal factors
+* Data visualization of above factors
 
 # Resources
 
