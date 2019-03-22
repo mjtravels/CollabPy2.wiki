@@ -10,3 +10,8 @@
   * \# of people scheduled to attend future meetups
   * frequency of past & future meetups (might need to set a cutoff)
   * longevity of group
+
+# Resources
+
+[DataCamp tutorial](https://www.datacamp.com/community/tutorials/meetup-api-data-json) - pulling one group at a time
+[Meetup documentation](https://www.meetup.com/meetup_api/docs/find/groups/) - how to find groups based on location/activity/etc data
