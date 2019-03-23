@@ -19,3 +19,10 @@
 * [DataCamp tutorial](https://www.datacamp.com/community/tutorials/meetup-api-data-json) - pulling one group at a time
 * [Meetup documentation](https://www.meetup.com/meetup_api/docs/find/groups/) - how to find groups based on location/activity/etc data
 * [Postman](https://www.getpostman.com/) - API solutions
+* Meetup API example projects
+  * [API OAuth1 example](https://github.com/rdohms/meetup-api-client#usage)
+  * [Unfinished?](https://github.com/Peer-Lab/mk42) - Python
+  * [SparkStream of RSVP's](https://github.com/gautham20/SparkStream-for-meetup)
+  * [kakfa-python, lots of oauth stuff](https://github.com/dpkp/kafka-python) - linked from above repo
+  * [Get info for 1 group from Meetup](https://github.com/pythonkc/pythonkc-meetups) - Python, old
+  * [GitHub Python search](https://github.com/search?l=Python&q=meetup.com&type=Repositories)
