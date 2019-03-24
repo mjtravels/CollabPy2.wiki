@@ -4,6 +4,7 @@
 
 * Connect to Meetup API
   * [Get API key](https://secure.meetup.com/meetup_api/key/) - required for 1st party applications
+  * [Pull data with signed API call](https://www.meetup.com/meetup_api/auth/#keysign)
   * [Enable OAuth](https://secure.meetup.com/meetup_api/oauth_consumers/) - only required for 3rd party applications that take actions on behalf of other users
 * Pull metadata on groups: provide list of cities/locations and get back the following:
   * \# of groups in each category
