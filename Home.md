@@ -13,6 +13,8 @@
   * \# of people scheduled to attend future meetups
   * frequency of past & future meetups (might need to set a cutoff)
   * longevity of group
+* Restrict groups to certain categories
+  * [APIT Console](https://secure.meetup.com/meetup_api/console/?path=/find/groups): `https://api.meetup.com/find/groups?&sign=true&photo-host=public&category=34&page=20`
 * Data analysis:
   * Provide a Meetup score for the city based on combination of personal factors
 * Data visualization of above factors
